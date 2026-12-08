@@ -58,7 +58,7 @@ const resume = {
     { value: 1, label: 'Virtual internship', decimals: 0 },
     { value: 2, label: 'Projects built', decimals: 0 },
     { value: 18, label: 'Technologies & tools', decimals: 0 },
-    { value: 8.67, label: 'Current CGPA', decimals: 2 },
+    { value: 8.69, label: 'Current CGPA', decimals: 2 },
   ],
 
   // ── Skills ─────────────────────────────────────────────────────────────────
@@ -183,7 +183,7 @@ const resume = {
       qualification: 'Computer Science Engineering',
       institution: 'VIT Bhopal University',
       period: '2023 – 2027',
-      score: 'CGPA 8.67',
+      score: 'CGPA 8.69',
       current: true,
     },
     {

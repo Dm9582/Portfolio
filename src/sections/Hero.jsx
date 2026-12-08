@@ -230,7 +230,7 @@ export default function Hero() {
                 <GraduationCap className="h-4 w-4" aria-hidden="true" />
               </span>
               <span>
-                <span className="block font-display text-sm font-semibold leading-none">8.67</span>
+                <span className="block font-display text-sm font-semibold leading-none">8.69</span>
                 <span className="mt-1 block text-[10px] uppercase tracking-wider text-muted">
                   CGPA
                 </span>
