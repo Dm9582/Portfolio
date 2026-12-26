@@ -122,14 +122,14 @@ live: 'https://your-project.example.com',
 
 If `live` is `null`, the card shows “Live demo unavailable” instead of a dead link.
 
-Current verified status (checked against the GitHub repositories on 8 Nov 2026):
+Current verified status (checked on 26 Dec 2026):
 
 | Project | Live deployment | Status |
 | --- | --- | --- |
 | EDUCHECK | https://educheck-rust.vercel.app | Verified — HTTP 200, login and register pages load |
-| MedSync | https://medsync-hospital.vercel.app | Verified — HTTP 200, demo login, dashboard, and AI chat API work |
+| ApnaDoc | https://apnadoc.vercel.app | Not linked yet — returns HTTP 500 because the Vercel project has no environment variables configured (`SESSION_SECRET`, `ADMIN_PASSCODE`, `DB_*`) |
 
-**Note:** Both repositories' GitHub **Homepage** fields now point to the verified deployments. EDUCHECK's old field (`educheck-five.vercel.app`) was an empty React starter; MedSync's old README link (`medsync-demo.vercel.app`) served an unrelated product and has been replaced with the new deployment URL.
+**Note:** ApnaDoc's GitHub **Homepage** field points to `https://apnadoc.vercel.app`, but that deployment currently fails with `FUNCTION_INVOCATION_FAILED` until its environment variables and a hosted MySQL database are configured. The portfolio card sets `live: null` so it shows “Live demo unavailable” instead of a broken link; after fixing the deployment, set `live` to the working URL in `src/data/resume.js`. EDUCHECK's old Homepage field (`educheck-five.vercel.app`) was an empty React starter and has been corrected to the live deployment.
 
 ### Change colours and fonts
 
@@ -201,7 +201,7 @@ Then test the contact links, resume download, and social preview after deploying
 These items were **not present** in the source resume, so they were not invented:
 
 - **Profile photo** — a designed placeholder is used; add one as described above.
-- **Live project demos** — both projects are linked to verified deployments. MedSync runs in demo mode with the credentials shown on its login screen (`demo@medsync.com` / `123456`); the AI assistant uses its built-in fallback responses until an OpenAI key is configured.
+- **Live project demos** — EDUCHECK is linked to its verified deployment. ApnaDoc's project details come from its GitHub repository README, but its Vercel deployment currently returns 500 because the required environment variables (`SESSION_SECRET`, `ADMIN_PASSCODE`, `DB_*`) are not configured, so the card shows “Live demo unavailable” rather than a dead link.
 - **Achievements** — the resume has no achievements section, so the section is intentionally omitted.
 - **Years of experience** — not claimed. The resume lists one virtual internship, so the About stats show “1 Virtual internship” rather than a fabricated number of years.
 - **Phone country code** — the resume prints `+9565145878`. Confirm whether the number needs a country code (for example `+91`) and update `contact.phone` / `contact.phoneHref`.

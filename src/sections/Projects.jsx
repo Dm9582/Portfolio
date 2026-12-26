@@ -29,7 +29,7 @@ export default function Projects() {
           eyebrow="Projects"
           titleId="projects-title"
           title="Selected projects, built end to end."
-          description="Two management systems that put my full-stack skills to work. Repository links come straight from my resume."
+          description="Two management systems that put my full-stack skills to work, with details from each project's repository."
         />
 
         <Stagger className="grid gap-6 md:grid-cols-2">

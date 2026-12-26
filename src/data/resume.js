@@ -4,7 +4,8 @@
  *  Everything shown on the site comes from this file. Edit content here — no
  *  component changes required.
  *
- *  Content is taken from "Dhruv-Kumar-Resume-Updated.pdf". Nothing was invented.
+ *  Personal details are taken from "Dhruv-Kumar-Resume-Updated.pdf"; project
+ *  details are taken from each project's GitHub repository. Nothing was invented.
  *  Items that were missing are marked with a comment and listed in README.md.
  * ─────────────────────────────────────────────────────────────────────────────
  */
@@ -132,27 +133,28 @@ const resume = {
   ],
 
   // ── Projects ───────────────────────────────────────────────────────────────
-  // Deployment links verified on 7 Nov 2026.
-  // MedSync is deployed to Vercel in demo mode from the GitHub repository.
-  // EDUCHECK: README deployment URL is live; the repo homepage field is stale.
+  // ApnaDoc details come from its GitHub README (checked 26 Dec 2026).
+  // Live demos verified on 26 Dec 2026. ApnaDoc's Vercel URL currently returns
+  // HTTP 500 because the project has no environment variables configured, so
+  // it is not linked until a working deployment exists.
   projects: [
     {
-      id: 'medsync',
-      title: 'MedSync',
+      id: 'apnadoc',
+      title: 'ApnaDoc',
       subtitle: 'Hospital Management System',
-      period: 'Nov 2025 – Feb 2026',
+      period: 'Dec 2026',
       overview:
-        'A hospital management platform for handling patients, doctors, and appointment scheduling.',
+        'A bilingual (English/Hindi) hospital management platform for patients and administrators — appointments, bed bookings, an AI health assistant, and emergency services.',
       bullets: [
-        'Managed patients, doctors, and appointment scheduling.',
-        'Implemented secure user authentication and RESTful APIs.',
-        'Developed a responsive frontend using React.',
+        'Built patient and admin portals for appointment booking, bed reservations, and hospital workflows.',
+        'Integrated an OpenAI health assistant and Twilio SMS confirmations with safe demo fallbacks.',
+        'Engineered a Node.js, Express, and MySQL REST API with session auth and zod validation, backed by 32 unit/API and 7 Playwright E2E tests.',
       ],
-      // Tags reflect only what the resume states.
-      tags: ['React', 'RESTful APIs', 'Authentication'],
-      repo: 'https://github.com/Dm9582/MedSync',
-      // Verified live deployment (demo mode).
-      live: 'https://medsync-hospital.vercel.app',
+      // Stack taken from the repository README and package.json.
+      tags: ['Node.js', 'Express', 'MySQL', 'OpenAI', 'Twilio'],
+      repo: 'https://github.com/Dm9582/ApnaDoc-Hospital-Management-System-',
+      // GitHub lists https://apnadoc.vercel.app, but it returns 500 (no env vars set).
+      live: null,
       visual: 'hospital',
     },
     {
